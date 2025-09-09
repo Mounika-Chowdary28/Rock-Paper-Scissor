@@ -1,0 +1,48 @@
+body{
+    background-image: url("image.png");
+}
+
+#header{
+    height:50px;
+    background-color: rgb(17, 7, 65);
+    text-align: center;
+    line-height: 45px;
+    color:white;
+}
+#pics{
+   
+    display:flex;
+    justify-content: center;
+    gap:10px;
+    margin-top:100px;
+
+}
+.image:active{
+    border:5px solid rgb(17, 7, 65);
+    border-radius: 50%;
+}
+.image{
+    display:flex;
+    justify-content: center;
+    gap:10px;
+}
+#score_board{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    font-size: 25px;
+    color:white;
+}
+#game{
+    height:20px;
+    background-color: rgb(17, 7, 65) ;
+    color:white;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    width:20%;
+    padding:10px;
+    margin-left:590px;
+    font-size:20px;
+    
+}
