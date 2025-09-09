@@ -1,48 +1,276 @@
 body{
     background-image: url("image.png");
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 #header{
-    height:50px;
+    height: 50px;
     background-color: rgb(17, 7, 65);
     text-align: center;
-    line-height: 45px;
-    color:white;
+    line-height: 50px;
+    color: white;
+    font-size: 18px;
+    width: 100%;
 }
-#pics{
-   
-    display:flex;
-    justify-content: center;
-    gap:10px;
-    margin-top:100px;
 
+#pics{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    padding: 0 20px;
 }
+
 .image:active{
-    border:5px solid rgb(17, 7, 65);
+    border: 5px solid rgb(17, 7, 65);
     border-radius: 50%;
 }
+
 .image{
-    display:flex;
+    display: flex;
     justify-content: center;
-    gap:10px;
+    gap: 10px;
+    max-width: 100px;
+    cursor: pointer;
 }
+
+.image img {
+    max-width: 100%;
+    height: auto;
+}
+
 #score_board{
-    display:flex;
+    display: flex;
     justify-content: center;
-    gap:20px;
-    font-size: 25px;
-    color:white;
+    gap: 15px;
+    font-size: 20px;
+    color: white;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    text-align: center;
 }
+
 #game{
-    height:20px;
-    background-color: rgb(17, 7, 65) ;
-    color:white;
-    display:flex;
+    height: auto;
+    min-height: 40px;
+    background-color: rgb(17, 7, 65);
+    color: white;
+    display: flex;
     justify-content: center;
-    align-items:center;
-    width:20%;
-    padding:10px;
-    margin-left:590px;
-    font-size:20px;
+    align-items: center;
+    width: 90%;
+    max-width: 300px;
+    padding: 15px 20px;
+    margin: 20px auto 0;
+    font-size: 18px;
+    border-radius: 5px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Mobile Phones (Portrait) - 320px to 480px */
+@media screen and (max-width: 480px) {
+    #header {
+        font-size: 16px;
+        height: 45px;
+        line-height: 45px;
+    }
     
+    #pics {
+        margin-top: 30px;
+        gap: 8px;
+        padding: 0 10px;
+    }
+    
+    .image {
+        max-width: 80px;
+        gap: 5px;
+    }
+    
+    #score_board {
+        font-size: 18px;
+        gap: 10px;
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+    
+    #game {
+        width: 95%;
+        font-size: 16px;
+        padding: 12px 15px;
+        margin-top: 15px;
+    }
+}
+
+/* Mobile Phones (Landscape) - 481px to 767px */
+@media screen and (min-width: 481px) and (max-width: 767px) {
+    #header {
+        font-size: 17px;
+    }
+    
+    #pics {
+        margin-top: 40px;
+        gap: 10px;
+    }
+    
+    .image {
+        max-width: 90px;
+    }
+    
+    #score_board {
+        font-size: 19px;
+        gap: 12px;
+        margin-top: 25px;
+    }
+    
+    #game {
+        width: 85%;
+        font-size: 17px;
+        padding: 13px 18px;
+    }
+}
+
+/* Tablets (Portrait) - 768px to 1024px */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    #header {
+        font-size: 20px;
+        height: 55px;
+        line-height: 55px;
+    }
+    
+    #pics {
+        margin-top: 70px;
+        gap: 15px;
+    }
+    
+    .image {
+        max-width: 120px;
+    }
+    
+    #score_board {
+        font-size: 22px;
+        gap: 18px;
+        margin-top: 35px;
+    }
+    
+    #game {
+        width: 60%;
+        max-width: 400px;
+        font-size: 19px;
+        padding: 15px 25px;
+        margin-top: 25px;
+    }
+}
+
+/* Small Desktop/Large Tablet - 1025px to 1200px */
+@media screen and (min-width: 1025px) and (max-width: 1200px) {
+    #header {
+        font-size: 22px;
+        height: 60px;
+        line-height: 60px;
+    }
+    
+    #pics {
+        margin-top: 80px;
+        gap: 12px;
+    }
+    
+    .image {
+        max-width: 130px;
+    }
+    
+    #score_board {
+        font-size: 24px;
+        gap: 20px;
+        margin-top: 40px;
+    }
+    
+    #game {
+        width: 40%;
+        max-width: 450px;
+        font-size: 20px;
+        padding: 15px 30px;
+        margin-top: 30px;
+    }
+}
+
+/* Large Desktop - 1201px and above */
+@media screen and (min-width: 1201px) {
+    #header {
+        font-size: 24px;
+        height: 65px;
+        line-height: 65px;
+    }
+    
+    #pics {
+        margin-top: 100px;
+        gap: 15px;
+    }
+    
+    .image {
+        max-width: 150px;
+    }
+    
+    #score_board {
+        font-size: 25px;
+        gap: 20px;
+        margin-top: 50px;
+    }
+    
+    #game {
+        width: 30%;
+        max-width: 500px;
+        font-size: 20px;
+        padding: 15px 30px;
+        margin-top: 40px;
+    }
+}
+
+/* Extra Large Screens - 1440px and above */
+@media screen and (min-width: 1440px) {
+    #pics {
+        margin-top: 120px;
+    }
+    
+    #score_board {
+        font-size: 26px;
+        margin-top: 60px;
+    }
+    
+    #game {
+        width: 25%;
+        font-size: 22px;
+    }
+}
+
+/* Ultra Wide Screens - 1920px and above */
+@media screen and (min-width: 1920px) {
+    #header {
+        font-size: 28px;
+        height: 70px;
+        line-height: 70px;
+    }
+    
+    #pics {
+        margin-top: 150px;
+    }
+    
+    #score_board {
+        font-size: 28px;
+        margin-top: 70px;
+    }
+    
+    #game {
+        width: 20%;
+        font-size: 24px;
+        padding: 20px 35px;
+    }
 }
